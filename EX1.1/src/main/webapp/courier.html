@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Courier Details</title>
+</head>
+<body>
+
+    <h2>Courier Charge Calculator</h2>
+
+    <form action="result.jsp" method="post">
+
+        Sender Name:
+        <input type="text" name="sender" required>
+        <br><br>
+
+        Parcel Weight (kg):
+        <input type="number" name="weight" step="0.1" required>
+        <br><br>
+
+        Destination:
+        <select name="destination">
+            <option value="Local">Local</option>
+            <option value="National">National</option>
+            <option value="International">International</option>
+        </select>
+        <br><br>
+
+        <input type="submit" value="Calculate Charge">
+
+    </form>
+
+</body>
+</html>
